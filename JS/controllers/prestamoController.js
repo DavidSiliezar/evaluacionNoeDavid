@@ -122,12 +122,6 @@ async function colocarDatosFormulario(id) {
 
     const estadoValor = prestamo.Estado || prestamo.estado || "";
     let optionExists = false;
-    for (let i = 0; i < selectCategoria.options.length; i++) {
-      if (selectCategoria.options[i].value === estadoValor) {
-        optionExists = true;
-        break;
-      }
-    }
     if (!optionExists && estadoValor !== "") {
       const option = document.createElement("option");
       option.value = estadoValor;

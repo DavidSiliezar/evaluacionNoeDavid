@@ -1,4 +1,4 @@
-const API_URL = 'https://retoolapi.dev/dhcYCE/data';
+const API_URL = 'https://retoolapi.dev/jyikq6/data';
 
 async function obtenerPrestamos() {
   try {
