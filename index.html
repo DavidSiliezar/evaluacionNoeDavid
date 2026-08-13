@@ -13,9 +13,7 @@
     <main class="container py-5">
       <section class="text-center mb-5">
         <h1 class="fw-bold">Sistema mini de Préstamos de Equipos</h1>
-        <p class="text-muted">
-          Noé David Saravia Siliezar - 20250065
-        </p>
+        <p class="text-muted">Noé David Saravia Siliezar - 20250065</p>
       </section>
       <section class="card shadow-sm mb-5">
         <div class="card-header bg-primary text-white">
@@ -34,23 +32,21 @@
               />
             </div>
             <div class="col-md-6">
-              <label for="txtEquipo" class="form-label">Equipo</label>
-              <input
-                type="number"
-                step="0.01"
-                class="form-control"
-                id="txtEquipo"
-                placeholder="Ejemplo: 148"
-              />
+              <label for="selectCategoriaEquipo" class="form-label"
+                >Equipo</label
+              >
+              <select class="form-select" id="selectCategoriaEquipo">
+                <option value="" disabled selected>Seleccione un equipo</option>
+                <option value="Bocina">Bocina</option>
+                <option value="Camara">Camara</option>
+                <option value="Proyector">Proyector</option>
+              </select>
             </div>
             <div class="col-md-6">
-              <label for="txtfechaPrestamo" class="form-label">fechaPrestamo</label>
-              <input
-                type="datetime"
-                class="form-control"
-                id="txtfechaPrestamo"
-                placeholder="Ejemplo: 15/06/2024"
-              />
+              <label for="txtfechaPrestamo" class="form-label"
+                >Fecha Prestamo</label
+              >
+              <input type="date" class="form-control" id="txtfechaPrestamo" />
             </div>
             <div class="col-md-6">
               <label for="selectCategoria" class="form-label">Estado</label>
@@ -65,7 +61,8 @@
                 Guardar prestamo
               </button>
               <button
-                id="btnCancelar" type="button"
+                id="btnCancelar"
+                type="button"
                 class="btn btn-secondary d-none"
               >
                 Cancelar
